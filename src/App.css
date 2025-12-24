@@ -1,0 +1,27 @@
+/* ============================================
+   App Component Styles
+   ============================================ */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gray-50);
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - var(--header-height) - var(--footer-height));
+  overflow: hidden;
+  background-color: var(--gray-50);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+}
+
+
